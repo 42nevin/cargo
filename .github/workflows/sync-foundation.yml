@@ -2,7 +2,7 @@ name: Sync official Cargo upstream
 
 on:
   schedule:
-    - cron: "23 */6 * * *"
+    - cron: "20 0 * * *"
   workflow_dispatch:
 
 permissions: {}
